@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ post.title }}</title>
+    <style>
+        body { font-family: Arial; background: #f5f5f5; padding: 30px; }
+        h1 { color: #d24577; }
+        .content { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+        a { color: #007bff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>{{ post.title }}</h1>
+    <p><small>Published on: {{ post.pub_date|date:"M d, Y H:i" }}</small></p>
+    <div class="content">
+        <p>{{ post.content }}</p>
+    </div>
+    <p><a href="/blog/">â† Back to blog</a></p>
+</body>
+</html>
